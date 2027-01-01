@@ -40,6 +40,30 @@
 
 ---
 
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber%202026-red?style=for-the-badge&logo=tryhackme&logoColor=white" />
+
+  # 🏆 Advent of Cyber 2026
+
+  ### Successfully Completed | TryHackMe
+
+  <img src="https://img.shields.io/badge/Cybersecurity-Learning-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hands--On-Labs-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/TryHackMe-Certified-red?style=flat-square" />
+
+  **Building practical cybersecurity skills through hands-on challenges.**
+
+  [📜 View My Certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-1RCBYAPK0H.pdf)
+
+  Certificate ID: `THM-1RCBYAPK0H`
+
+</div>
+
+---
+
+
 ### 🧑‍💻 Terminal Session
 
 ```bash
